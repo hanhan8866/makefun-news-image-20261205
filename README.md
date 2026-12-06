@@ -12,12 +12,12 @@ standard library only) draws the whole page and writes it to
 ## The day's news
 
 1. **China tunnel fire toll rises to 26** — a truck caught fire in Ningde, Fujian.
-2. **Hostages held at Pakistan's Reko Diq mine** — rescue operation underway
-   in Balochistan.
+2. **Pakistan concludes Reko Diq rescue** — officials say over 1,000 employees
+   were evacuated.
 3. **The Gambia votes for president** — voters cast marbles as Adama Barrow
    seeks a third term. (No verified official result was available at the
    time of writing, so no winner is claimed.)
-4. **Russian strikes kill four in Ukraine** — Kyiv and the Kaniv dam were
+4. **Russian strikes kill at least 12 in Ukraine** — Kyiv and the Kaniv dam were
    targeted.
 5. **MI6 chief urges independent AI testing** — at the Doha Forum in Qatar.
 
