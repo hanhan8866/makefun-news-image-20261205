@@ -173,14 +173,14 @@ class Canvas:
 def draw_gambia_illustration(cv):
     # Illustration area: x 388..988, y 365..800. The drum assembly is
     # centred on the illustration area (centre x = 688).
-    # Cobalt band: 20% of the illustration width, centred behind the drum.
-    cv.fill_rect(628, 365, 748, 800, COBALT)
-
     drum_cx = 688
     drum_rx = 150
     lid_cy = 600
     lid_ry = 16
     bot_cy = 782
+
+    # End the cobalt band above the drum's curved base.
+    cv.fill_rect(628, 365, 748, bot_cy - 1, COBALT)
 
     # --- drum body: per-column shading, taller at the centre -----------
     # (cylinder: the lid's front edge and the bottom rim are ellipses
@@ -292,9 +292,9 @@ def build_page(atlas):
 
     # --- Reko Diq (255..365) -------------------------------------------
     cv.draw_text(atlas, "sans36", MARGIN, 302,
-                 "Hostages held at Pakistan's Reko Diq mine", INK)
+                 "Pakistan concludes Reko Diq rescue", INK)
     cv.draw_text(atlas, "sans28", MARGIN, 344,
-                 "Rescue operation underway in Balochistan.", INK)
+                 "Officials say over 1,000 employees were evacuated.", INK)
     rule(cv, 365)
 
     # --- The Gambia (365..800) -----------------------------------------
@@ -314,7 +314,7 @@ def build_page(atlas):
     # --- bottom strip (800..1024): two stories side by side ------------
     cv.fill_rect(512, 812, 513, 1012, INK)
     cv.draw_text(atlas, "sans34", MARGIN, 862, "Russian strikes kill", INK)
-    cv.draw_text(atlas, "sans34", MARGIN, 903, "four in Ukraine", INK)
+    cv.draw_text(atlas, "sans34", MARGIN, 903, "at least 12 in Ukraine", INK)
     cv.draw_text(atlas, "sans28", MARGIN, 948,
                  "Kyiv and the Kaniv dam", INK)
     cv.draw_text(atlas, "sans28", MARGIN, 982, "were targeted.", INK)
