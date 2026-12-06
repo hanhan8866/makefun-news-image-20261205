@@ -31,15 +31,15 @@ STYLES = [
     ("sans54", SANS_BOLD, 54, ["China tunnel fire toll rises to 26"]),
     ("sans28", SANS, 28, [
         "A truck caught fire in Ningde, Fujian.",
-        "Rescue operation underway in Balochistan.",
+        "Officials say over 1,000 employees were evacuated.",
         "Voters cast marbles as Adama Barrow seeks a third term.",
         "Kyiv and the Kaniv dam were targeted.",
         "At the Doha Forum in Qatar.",
     ]),
-    ("sans36", SANS_BOLD, 36, ["Hostages held at Pakistan's Reko Diq mine"]),
+    ("sans36", SANS_BOLD, 36, ["Pakistan concludes Reko Diq rescue"]),
     ("sans38", SANS_BOLD, 38, ["The Gambia votes for president"]),
     ("sans34", SANS_BOLD, 34, [
-        "Russian strikes kill four in Ukraine",
+        "Russian strikes kill at least 12 in Ukraine",
         "MI6 chief urges independent AI testing",
     ]),
 ]
